@@ -1,0 +1,126 @@
+/* ==============================
+   DARK GLASS WAYBAR – HYPRLAND
+   Wallpaper color: #28292E
+================================ */
+
+/* ===== GLOBAL ===== */
+* {
+  font-family: "SF Pro Display", "CaskaydiaMono Nerd Font Propo";
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 0;
+}
+
+/* ===== WAYBAR WINDOW ===== */
+window#waybar {
+  background: transparent;
+  padding: 4px 8px;
+}
+
+/* ===== GROUP SPACING ===== */
+#workspaces,
+#clock,
+#cpu,
+#memory,
+#pulseaudio,
+#battery,
+#tray,
+#custom-media,
+#custom-notification {
+  background: rgba(28, 28, 30, 0.88);
+  border-radius: 999px;
+  padding: 4px 10px;
+  margin: 0 6px;
+}
+
+/* ===== WORKSPACES ===== */
+#workspaces {
+  padding: 3px 6px;
+}
+
+#workspaces button {
+  all: unset;
+  margin: 0 3px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #9aa0b8;
+  transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+#workspaces button.active {
+  background: #3b3f55;
+  color: #cdd6f4;
+}
+
+#workspaces button.urgent {
+  background: #eb4d4b;
+  color: #ffffff;
+}
+
+/* ===== CLOCK ===== */
+#clock {
+  color: #bfc7ff;
+  font-weight: 700;
+}
+
+/* ===== SYSTEM INFO ===== */
+#cpu {
+  color: #f9e2af;
+}
+
+#memory {
+  color: #89dceb;
+}
+
+#pulseaudio {
+  color: #e4e6e4;
+}
+
+#battery {
+  color: #cdd6f4;
+}
+
+#battery.charging,
+#battery.plugged {
+  color: #8ce184;
+}
+
+/* ===== BATTERY CRITICAL ===== */
+@keyframes blink {
+  to {
+    background-color: rgba(245, 60, 60, 0.7);
+    color: #ffffff;
+  }
+}
+
+#battery.critical:not(.charging) {
+  animation: blink 0.6s steps(12) infinite alternate;
+}
+
+/* ===== TRAY ===== */
+#tray {
+  padding: 4px 8px;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+  background-color: #eb4d4b;
+  border-radius: 999px;
+}
+
+/* ===== MEDIA ===== */
+#custom-media {
+  color: #a6e3a1;
+}
+
+/* ===== NOTIFICATION ===== */
+#custom-notification {
+  color: #f5c2e7;
+}

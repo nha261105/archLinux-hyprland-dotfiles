@@ -1,0 +1,13 @@
+/**
+ * Dark Neutral Rofi Theme
+ * Match Kitty + Hyprland Blur
+ */
+ 
+* {
+    background:     rgb(29, 29, 31);
+    background-alt: #262831FF;
+    foreground:     #D1D5DBFF;
+    selected:       #3B4252FF;
+    active:         #81A1C1FF;
+    urgent:         #BF616AFF;
+}

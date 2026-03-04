@@ -1,0 +1,251 @@
+* {
+  /* `otf-font-awesome` is required to be installed for icons */
+  font-family: "CaskaydiaMono Nerd Font Propo", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+window#waybar {
+  background: transparent;
+  border-radius: 28px;
+  padding: 2px 15px;
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+#workspaces button {
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+#workspaces button:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+#workspaces button.active {
+  background: #e8eaed;
+  color: #323d49;
+}
+
+#workspaces button.focused {
+  background-color: #123942;
+  box-shadow: inset 0 -3px #ffffff;
+}
+
+#workspaces button.urgent {
+  background-color: #eb4d4b;
+}
+
+#mode {
+  background-color: #123942;
+  box-shadow: inset 0 -3px #ffffff;
+}
+
+#window,
+#workspaces {
+  margin: 0 4px;
+}
+
+/* If workspaces is the leftmost module, omit left margin */
+.modules-left > widget:first-child > #workspaces {
+  margin-left: 0;
+}
+
+/* If workspaces is the rightmost module, omit right margin */
+.modules-right > widget:last-child > #workspaces {
+  margin-right: 0;
+}
+
+@keyframes blink {
+  to {
+    background-color: #ffffff;
+    color: #000000;
+  }
+}
+
+/* Using steps() instead of linear as a timing function to limit cpu usage */
+#battery.critical:not(.charging) {
+  background-color: #f53c3c;
+  color: #ffffff;
+  animation-name: blink;
+  animation-duration: 0.5s;
+  animation-timing-function: steps(12);
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+#pulseaudio,
+#battery,
+#cpu,
+#memory {
+  background: rgba(131, 110, 110, 0.08);
+  padding: 2px 9px;
+}
+
+#pulseaudio:hover,
+#battery:hover,
+#cpu:hover,
+#memory:hover,
+#tray:hover,
+#custom-notification:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+#pulseaudio {
+  border-radius: 999px 0 0 999px;
+  color: #f38ba8;
+}
+
+#memory {
+  border-radius: 0 999px 999px 0;
+  margin-right: 10px;
+}
+
+#cpu {
+  color: #f9e2af; /* yellow */
+}
+
+#memory {
+  color: #89dceb; /* sky */
+}
+
+#tray,
+#custom-notification {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2px 8px;
+}
+
+#tray {
+  border-radius: 999px 0 0 999px;
+}
+
+#tray:focus {
+  background: none;
+}
+
+#custom-notification {
+  border-radius: 0 999px 999px 0;
+}
+
+#battery.charging,
+#battery.plugged {
+  color: #a6e3a1;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+  -gtk-icon-effect: highlight;
+  background-color: #eb4d4b;
+}
+
+#clock {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-weight: 600;
+  color: #acbdf3;
+}
+
+#custom-media {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2px 9px;
+  border-radius: 999px;
+  margin-right: 10px;
+  color: #1de964;
+}
+
+/* #clock {
+  background-color: #123942;
+}
+
+#battery {
+  background-color: #ffffff;
+  color: #000000;
+} */
+
+/* label:focus {
+  background-color: #123942;
+}
+
+#pulseaudio {
+  background-color: #123942;
+}
+
+#pulseaudio.muted {
+  background-color: #123942;
+}
+
+#wireplumber {
+  background-color: #123942;
+}
+
+#wireplumber.muted {
+  background-color: #123942;
+}
+
+#custom-media {
+  background-color: #123942;
+  min-width: 100px;
+}
+
+#custom-media.custom-spotify {
+  background-color: #123942;
+}
+
+#custom-media.custom-vlc {
+  background-color: #123942;
+}
+
+#tray {
+  background-color: #123942;
+}
+
+
+#idle_inhibitor {
+  background-color: #123942;
+}
+
+#idle_inhibitor.activated {
+  background-color: #123942;
+  color: #2d3436;
+}
+
+#mpd {
+  background-color: #123942;
+}
+
+#mpd.disconnected {
+  background-color: #123942;
+}
+
+#mpd.stopped {
+  background-color: #123942;
+}
+
+#mpd.paused {
+  background-color: #123942;
+} */
+
+/* 
+chung style + bg + color
+#pulseaudio,
+#pulseaudio.muted,
+#wireplumber,
+#wireplumber.muted,
+#custom-media,
+#custom-media.custom-spotify,
+#custom-media.custom-vlc,
+#tray,
+#idle_inhibitor,
+#idle_inhibitor.activated,
+#mpd,
+#mpd.disconnected,
+#mpd.stopped,
+#mpd.paused {
+  background-color: #123942;
+}
+*/
